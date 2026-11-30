@@ -1,7 +1,7 @@
 local Env = {
-  terminal    = "ghostty",
+  terminal    = "kitty",
   fileManager = "dolphin",
-  menu        = "qs ipc call launcher toggle",
+  menu        = "noctalia msg panel-toggle launcher",
   browser     = "flatpak run app.zen_browser.zen",
   mainMod     = "SUPER"
 }
