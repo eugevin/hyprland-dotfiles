@@ -3,5 +3,6 @@ hl.monitor({
     mode     = "2560x1440@240",
     position = "auto",
     scale    = "auto",
-    vrr      = 0
+    vrr      = 2,
+    bitdepth = 10,
 })
