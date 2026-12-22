@@ -1,0 +1,81 @@
+* {
+    font-family: "BlexMono Nerd Font";
+    font-size: 14px;
+}
+
+@define-color fg      #ebdbb2;
+@define-color accent  #fe8019;
+@define-color dim     #a89984;
+@define-color red     #fb4934;
+@define-color yellow  #fabd2f;
+@define-color green   #b8bb26;
+
+window#waybar {
+    background-color: rgba(38, 32, 26, 0.92);
+    color: @fg;
+    border-radius: 0;
+}
+
+button {
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    text-shadow: none;
+    -gtk-icon-shadow: none;
+}
+
+#clock,
+#pulseaudio,
+#network,
+#cpu,
+#memory,
+#tray {
+    padding: 4px 12px;
+    color: @fg;
+}
+
+#workspaces button {
+    color: @dim;
+    padding: 4px 10px;
+}
+#workspaces button:hover {
+    color: @fg;
+}
+#workspaces button.active {
+    color: @accent;
+}
+
+#clock {
+    color: @fg;
+}
+
+#pulseaudio.muted {
+    color: @dim;
+}
+#network.disconnected,
+#network.disabled {
+    color: @red;
+}
+#battery.charging {
+    color: @green;
+}
+#battery.warning {
+    color: @yellow;
+}
+#battery.critical {
+    color: @red;
+}
+
+#tray image {
+    margin: 0 6px;
+}
+
+tooltip {
+    background-color: rgba(38, 32, 26, 0.95);
+    border: 1px solid @accent;
+    border-radius: 0;
+    color: @fg;
+}
+tooltip label {
+    color: @fg;
+}

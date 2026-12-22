@@ -56,4 +56,7 @@ hl.bind("XF86AudioPlay",  hl.dsp.exec_cmd("playerctl play-pause"), { locked = tr
 hl.bind("XF86AudioPrev",  hl.dsp.exec_cmd("playerctl previous"),   { locked = true })
 
 -- Screenshots
-hl.bind("Print", hl.dsp.exec_cmd('noctalia msg screenshot-region'))
+hl.bind("Print", hl.dsp.exec_cmd('grim -g "$(slurp -d)" - | wl-copy'))
+
+-- Waybar
+hl.bind(mainMod .. " + W", hl.dsp.exec_cmd('pkill -SIGUSR1 -x waybar'))

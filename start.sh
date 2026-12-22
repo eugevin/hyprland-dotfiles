@@ -11,7 +11,7 @@ sudo pacman -S --needed git less base-devel
 
 echo "Installing core components..."
 sudo pacman -S --needed firefox kitty dolphin \
-  hyprland hyprpolkitagent xdg-desktop-portal-hyprland noctalia wl-clipboard \
+  hyprland hyprpolkitagent xdg-desktop-portal-hyprland wl-clipboard waybar hyprpaper mako grim slurp rofi \
   pipewire wireplumber pipewire-pulse pavucontrol \
   mpv gwenview \
   ttf-ibmplex-mono-nerd otf-font-awesome noto-fonts-cjk
@@ -24,3 +24,4 @@ git clone https://github.com/eugevin/hyprland-dotfiles.git ~/.dotfiles
 
 echo "Linking configurations..."
 rm -rf ~/.config/hypr && ln -sf ~/.dotfiles/hypr ~/.config/hypr
+rm -rf ~/.config/waybar && ln -sf ~/.dotfiles/waybar ~/.config/waybar
