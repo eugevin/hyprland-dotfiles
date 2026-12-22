@@ -13,7 +13,12 @@
   },
 
   "pulseaudio": {
-    "format": "VOL {volume}%"
+    "format": "VOL {volume}%",
+    "format-muted": "MUT {volume}%",
+    "on-click": "pactl set-sink-mute @DEFAULT_SINK@ toggle",
+    "on-scroll-up": "pactl set-sink-volume @DEFAULT_SINK@ +5%",
+    "on-scroll-down": "pactl set-sink-volume @DEFAULT_SINK@ -5%",
+    "on-click-right": "pavucontrol"
   },
 
   "cpu": {

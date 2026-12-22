@@ -30,6 +30,13 @@ hl.window_rule({
     float = true,
 })
 
+hl.window_rule({
+    name  = "pavucontrol-float",
+    match = { class = "(?i).*pavucontrol.*" },
+    float = true,
+    center = true,
+})
+
 for i = 1, 5 do
   hl.workspace_rule({ workspace = i, persistent = true })
 end
