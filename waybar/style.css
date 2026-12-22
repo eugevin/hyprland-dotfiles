@@ -26,7 +26,6 @@ button {
 
 #clock,
 #pulseaudio,
-#network,
 #cpu,
 #memory,
 #tray {
@@ -51,19 +50,6 @@ button {
 
 #pulseaudio.muted {
     color: @dim;
-}
-#network.disconnected,
-#network.disabled {
-    color: @red;
-}
-#battery.charging {
-    color: @green;
-}
-#battery.warning {
-    color: @yellow;
-}
-#battery.critical {
-    color: @red;
 }
 
 #tray image {
