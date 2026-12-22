@@ -25,3 +25,4 @@ git clone https://github.com/eugevin/hyprland-dotfiles.git ~/.dotfiles
 echo "Linking configurations..."
 rm -rf ~/.config/hypr && ln -sf ~/.dotfiles/hypr ~/.config/hypr
 rm -rf ~/.config/waybar && ln -sf ~/.dotfiles/waybar ~/.config/waybar
+rm -rf ~/.config/rofi && ln -sf ~/.dotfiles/rofi ~/.config/rofi

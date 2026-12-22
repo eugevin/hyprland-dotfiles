@@ -1,0 +1,105 @@
+configuration {
+    font: "BlexMono Nerd Font 12";
+}
+
+* {
+    bg:     rgba(38, 32, 26, 0.92);
+    fg:     #ebdbb2;
+    accent: #fe8019;
+    dim:    #a89984;
+    red:    #fb4934;
+    yellow: #fabd2f;
+    dark:   #1d2021;
+    alt:    #32302f;
+
+    background:                  @bg;
+    foreground:                  @fg;
+    border-color:                @accent;
+    separatorcolor:              @dim;
+
+    normal-background:           @bg;
+    normal-foreground:           @fg;
+    alternate-normal-background: @alt;
+    alternate-normal-foreground: @fg;
+    selected-normal-background:  @accent;
+    selected-normal-foreground:  @dark;
+
+    active-background:           @yellow;
+    active-foreground:           @dark;
+    alternate-active-background: @yellow;
+    alternate-active-foreground: @dark;
+    selected-active-background:  @yellow;
+    selected-active-foreground:  @dark;
+
+    urgent-background:           @red;
+    urgent-foreground:           @dark;
+    alternate-urgent-background: @red;
+    alternate-urgent-foreground: @dark;
+    selected-urgent-background:  @red;
+    selected-urgent-foreground:  @dark;
+}
+
+window {
+    padding:          0;
+    background-color: @bg;
+    border:           2px solid;
+    border-color:     @accent;
+}
+
+mainbox {
+    padding: 0;
+    border:  0;
+}
+
+inputbar {
+    padding: 10px 14px;
+    spacing: 0;
+}
+
+prompt {
+    text-color: @accent;
+}
+
+entry {
+    text-color:        @fg;
+    placeholder-color: @dim;
+}
+
+textbox-prompt-colon {
+    str:    "";
+    margin: 0;
+}
+
+case-indicator,
+num-filtered-rows,
+textbox-num-sep,
+num-rows {
+    text-color: @dim;
+}
+
+overlay {
+    background-color: @accent;
+    text-color:       @dark;
+}
+
+listview {
+    padding: 0;
+    border:  0;
+}
+
+element {
+    padding: 6px 14px;
+    border:  0;
+}
+
+scrollbar {
+    handle-color: @dim;
+}
+
+message {
+    border-color: @dim;
+}
+
+textbox {
+    text-color: @fg;
+}
